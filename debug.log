@@ -1185,3 +1185,4 @@
 2026-12-12 23:46:41,391 - ERROR: HTTPSConnectionPool(host='www.kuleuven.be', port=443): Max retries exceeded with url: /doctoraatsverdediging/overzicht/F_50000486_actueel.html (Caused by NewConnectionError("HTTPSConnection(host='www.kuleuven.be', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
 2026-12-13 23:30:58,404 - ERROR: Failed to fetch the PhD calender webpage.
 2026-12-15 04:35:08,399 - ERROR: Failed to fetch the PhD calender webpage.
+2026-12-16 03:30:11,809 - ERROR: Failed to fetch the PhD calender webpage.
